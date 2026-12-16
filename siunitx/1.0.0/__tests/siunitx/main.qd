@@ -1,0 +1,11 @@
+.include {../../main.qd}
+
+Quantity: $ \qty{9.81}{\meter\per\second\squared} $
+
+Legacy SI: $ \SI{3}{\kilo\meter\per\second} $
+
+Range: $ \qtyrange{20}{25}{\degreeCelsius} $
+
+Angle: $ \ang{45} $
+
+Prefixes and units: $ \qty{10}{\micro\ohm} $ and $ \qty{50}{\percent} $

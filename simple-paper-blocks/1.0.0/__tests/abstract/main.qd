@@ -1,0 +1,8 @@
+.doclang {english}
+.include {../../main.qd}
+
+.abstract
+    This is my abstract.
+
+.abstract alignment:{end}
+    This is my second abstract.

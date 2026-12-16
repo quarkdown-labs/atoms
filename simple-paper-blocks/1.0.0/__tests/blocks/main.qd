@@ -1,0 +1,17 @@
+.doclang {english}
+.include {../../main.qd}
+.numbering
+    - theorems: 1.1
+    - proofs: 1.i
+
+.definition
+    This is my definition.
+
+.lemma
+    This is my lemma.
+
+.theorem
+    This is my theorem.
+
+.proof
+    And this is my proof.

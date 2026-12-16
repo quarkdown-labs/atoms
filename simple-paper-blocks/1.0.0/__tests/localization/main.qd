@@ -1,0 +1,16 @@
+.doclang {English}
+.include {../../main.qd}
+
+.localization {simple-paper-blocks} merge:{yes}
+    - English
+        - abstract: Summary
+        - theorem: Claim
+
+.abstract
+    Overridden abstract title.
+
+.definition
+    Default definition title stays intact.
+
+.theorem
+    Overridden theorem title.

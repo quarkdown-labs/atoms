@@ -1,0 +1,25 @@
+.doclang {italian}
+.include {../../main.qd}
+.numbering
+    - definitions: A
+    - proofs: a
+    - problem: a
+
+.definition
+    Questa è la mia definizione.
+
+.paperblocksuffix {:}
+.proofend {#}
+
+.proof
+    Questa è la mia dimostrazione.
+
+.function {problem}
+    content:
+    .namedparagraph {Problem} tag:{problem} content:{.content}
+
+.problem
+    First problem.
+
+.problem
+    Second problem.

@@ -1,0 +1,16 @@
+.doclang {english}
+.include {../../main.qd}
+
+.extend {namedparagraph}
+    .container classname:{block-wrapper} background:{rgb(240, 244, 255)}
+        .super
+
+.extend {theorem}
+    .container classname:{theorem-wrapper} foreground:{rgb(0, 0, 128)}
+        .super
+
+.definition
+    A wrapped definition.
+
+.theorem
+    A wrapped theorem.
