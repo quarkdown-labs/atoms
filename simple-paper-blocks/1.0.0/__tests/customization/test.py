@@ -2,7 +2,7 @@ from playwright.sync_api import expect
 
 
 def test_localized_numbered_definition(page):
-    expect(page.get_by_text("Definizione A: Questa è la mia definizione.")).to_be_visible()
+    expect(page.get_by_text("Definizione A. Questa è la mia definizione.")).to_be_visible()
 
 
 def test_custom_suffix_and_proof_end(page):
